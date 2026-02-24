@@ -1,0 +1,11 @@
+./services/api-gateway/.env.local
+./services/api-gateway/.env.development
+
+./services/ingestion/.env.local
+./services/ingestion/.env.development
+
+./services/transcoding/.env.local
+./services/transcoding/.env.development
+
+./services/moderation/.env.local
+./services/moderation/.env.development
